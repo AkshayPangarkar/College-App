@@ -1,4 +1,4 @@
-# 🎓 College App – VIIT
+# 🎓 College App
 
 A centralized college management mobile application developed using **Flutter and Firebase** to simplify academic information access and college communication for students.
 
